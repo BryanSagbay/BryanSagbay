@@ -1,17 +1,4 @@
 
-
-SQL SELECT TOP
-SQL EXISTS
-
-SQL ANY and ALL
-
-SQL CASE
-
-SQL Comments
-
-SQL Database
-SQL Database tutorials can be found here:
-
 SQL Certification
 Get Certified in SQL
 Complete the W3Schools SQL course, strengthen your knowledge, and earn a certificate you can add to your CV, portfolio, and LinkedIn profile.
