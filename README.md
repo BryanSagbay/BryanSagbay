@@ -1,33 +1,3 @@
-
-SQL Certification
-Get Certified in SQL
-Complete the W3Schools SQL course, strengthen your knowledge, and earn a certificate you can add to your CV, portfolio, and LinkedIn profile.
-
-W3Schools SQL Certificate
-w
-3
-s
-c
-h
-o
-o
-l
-s
-C
-E
-R
-T
-I
-F
-I
-E
-D
-.
-2
-0
-2
-6
-
 W3Schools Black Week: get everything, 85% off
      
 
