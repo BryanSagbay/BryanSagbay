@@ -1,21 +1,3 @@
-W3Schools Black Week: get everything, 85% off
-     
-
-This way to the W3Schools Adventure app
-Learn more about Adventure Mode›
-Free account
-
-Track your progress
-XP earned
-0
-Day streak
-0
-Spaces
-0
-League
-—
-Sign in to track progress
-New
 
 Learn in Adventure Mode
 Coding fundamentals as bite-sized lessons and challenges.
