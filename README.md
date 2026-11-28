@@ -1,29 +1,6 @@
 
 
 SQL SELECT TOP
-
-SQL MIN() and MAX()
-
-SQL COUNT, AVG() and SUM()
-
-SQL LIKE
-
-SQL Wildcards
-
-SQL IN
-
-SQL BETWEEN
-
-SQL Aliases
-
-SQL Joins
-
-SQL UNION
-
-SQL GROUP BY
-
-SQL HAVING
-
 SQL EXISTS
 
 SQL ANY and ALL
