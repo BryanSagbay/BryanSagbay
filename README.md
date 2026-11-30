@@ -1,6 +1,4 @@
-]t_name, last_name FROM employees WHERE department = 'Corporate';
-Usa el código con precaución.
-Retrieves specific columns from a table based on a filter condition.
+etrieves specific columns from a table based on a filter condition.
 Insert data (INSERT INTO):
 sql
 INSERT INTO Mattress_table (brand_name, cost) VALUES ('A', '499');
