@@ -1,9 +1,3 @@
-
-DELETE FROM employees WHERE id = 101;
-Usa el código con precaución.
-Removes records from a table.
-Create a table (CREATE TABLE):
-sql
 CREATE TABLE customers (id INT PRIMARY KEY, name VARCHAR(100));
 Usa el código con precaución.
 Defines a new table structure in the database.
