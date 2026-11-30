@@ -1,6 +1,4 @@
-etrieves specific columns from a table based on a filter condition.
-Insert data (INSERT INTO):
-sql
+
 INSERT INTO Mattress_table (brand_name, cost) VALUES ('A', '499');
 Usa el código con precaución.
 Adds a new record into a table.
