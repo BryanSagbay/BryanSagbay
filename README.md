@@ -1,7 +1,4 @@
-SQL (Structured Query Language) examples include statements used to query, insert, update, delete, and structure data in relational databases. 
 
-Amazon Web Services (AWS)
- +2
 Common SQL Statement Examples
 Retrieve data (SELECT):
 sql
