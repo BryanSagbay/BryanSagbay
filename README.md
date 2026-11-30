@@ -1,16 +1,3 @@
-\
-SELECT department, COUNT(*) FROM employees GROUP BY department;
-Usa el código con precaución.
-Groups rows to calculate summary values across a table. 
-
-LearnSQL.com
- +6
-Examples of SQL Database Systems
-Popular relational database management systems that use SQL include MySQL, PostgreSQL, Oracle, SQL Server, and SQLite. 
-
-Quora
-You can try interactive statements on W3Schools or browse more beginner queries on LearnSQL.com. 
-
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
