@@ -1,8 +1,4 @@
-CREATE TABLE customers (id INT PRIMARY KEY, name VARCHAR(100));
-Usa el código con precaución.
-Defines a new table structure in the database.
-Combine tables and summarize (JOIN, GROUP BY):
-sql
+\
 SELECT department, COUNT(*) FROM employees GROUP BY department;
 Usa el código con precaución.
 Groups rows to calculate summary values across a table. 
