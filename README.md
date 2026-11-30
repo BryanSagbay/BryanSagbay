@@ -1,10 +1,4 @@
-Update data (UPDATE):
-sql
-UPDATE employees SET salary = 75000 WHERE id = 101;
-Usa el código con precaución.
-Modifies existing records in a table.
-Delete data (DELETE):
-sql
+
 DELETE FROM employees WHERE id = 101;
 Usa el código con precaución.
 Removes records from a table.
