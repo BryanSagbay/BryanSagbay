@@ -1,7 +1,3 @@
-
-INSERT INTO Mattress_table (brand_name, cost) VALUES ('A', '499');
-Usa el código con precaución.
-Adds a new record into a table.
 Update data (UPDATE):
 sql
 UPDATE employees SET salary = 75000 WHERE id = 101;
