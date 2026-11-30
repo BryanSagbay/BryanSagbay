@@ -1,8 +1,4 @@
-
-Common SQL Statement Examples
-Retrieve data (SELECT):
-sql
-SELECT first_name, last_name FROM employees WHERE department = 'Corporate';
+]t_name, last_name FROM employees WHERE department = 'Corporate';
 Usa el código con precaución.
 Retrieves specific columns from a table based on a filter condition.
 Insert data (INSERT INTO):
