@@ -1,12 +1,3 @@
-
-
-Medium
-2. WHERE — Filter Data
-Narrows down your results to only the rows that meet a specific condition. 
-
-Cambridge Coaching
- +1
-sql
 SELECT * 
 FROM customers 
 WHERE country = 'Canada';
