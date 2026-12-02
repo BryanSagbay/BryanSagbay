@@ -1,9 +1,3 @@
-
-YouTube
-·Matt Mike
- +3
-(Note: If you are building or modifying databases rather than just reading data, "basic SQL" often refers to the core CRUD commands: CREATE, SELECT, INSERT, UPDATE, and DELETE.) 
-
 DbVisualizer
  +1
 1. SELECT (and FROM) — Fetch Data
