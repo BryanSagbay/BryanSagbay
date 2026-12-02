@@ -1,17 +1,4 @@
-3. ORDER BY — Sort Data
-Sorts your results in ascending (ASC, the default) or descending (DESC) order based on one or more columns. 
-
-Whizlabs
- +1
-sql
-SELECT product_name, price 
-FROM products 
-ORDER BY price DESC;
-Usa el código con precaución.
-4. GROUP BY — Aggregate Data
-Groups rows that share the same values so you can run summary calculations on them (like COUNT, SUM, AVG, MIN, or MAX). 
-
-YouTube
+sYouTube
 ·Uplatz
  +1
 sql
