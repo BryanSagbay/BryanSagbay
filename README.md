@@ -1,14 +1,5 @@
 
 
-YouTube
-·Uplatz
- +1
-sql
-SELECT first_name, email 
-FROM customers;
-Usa el código con precaución.
-(Tip: Use SELECT * to grab every column in the table.) 
-
 Medium
 2. WHERE — Filter Data
 Narrows down your results to only the rows that meet a specific condition. 
