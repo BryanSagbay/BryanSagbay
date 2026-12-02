@@ -1,14 +1,3 @@
-sYouTube
-·Uplatz
- +1
-sql
-SELECT country, COUNT(*) AS customer_count 
-FROM customers 
-GROUP BY country;
-Usa el código con precaución.
-5. JOIN — Combine Tables
-Connects two or more tables together using a related column (like a user ID) so you can view combined data in one result. 
-
 Facebook
  +1
 sql
