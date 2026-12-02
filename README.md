@@ -1,7 +1,4 @@
-DbVisualizer
- +1
-1. SELECT (and FROM) — Fetch Data
-Retrieves specific columns or all data from a database table. 
+
 
 YouTube
 ·Uplatz
