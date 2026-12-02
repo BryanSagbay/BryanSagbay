@@ -1,4 +1,3 @@
-The 5 basic SQL queries (or essential clauses/commands) used to retrieve, filter, and organize data are SELECT, WHERE, ORDER BY, GROUP BY, and JOIN. Together, these cover the vast majority of everyday database querying and data analysis tasks. 
 
 YouTube
 ·Matt Mike
