@@ -1,10 +1,3 @@
-Facebook
- +1
-sql
-SELECT orders.order_id, customers.first_name 
-FROM orders 
-JOIN customers ON orders.customer_id = customers.id;
-Usa el código con precaución.
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
