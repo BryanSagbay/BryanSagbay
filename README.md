@@ -1,7 +1,3 @@
-SELECT * 
-FROM customers 
-WHERE country = 'Canada';
-Usa el código con precaución.
 3. ORDER BY — Sort Data
 Sorts your results in ascending (ASC, the default) or descending (DESC) order based on one or more columns. 
 
