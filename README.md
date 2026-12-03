@@ -1,10 +1,3 @@
-The editor consists of the following areas:
-
-Editor details
-The scrollbar shows errors and warnings in the current file.
-
-Breadcrumbs help you navigate inside the code in the current file.
-
 The gutter shows line numbers, annotations, and context-dependent action icons.
 
 Tabs show the names of the currently opened files.
