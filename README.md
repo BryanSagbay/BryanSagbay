@@ -1,30 +1,3 @@
-The top of the scrollbar has the Inspections widget that gives you a brief summary of the code problems. Click the widget to get more information on each detected problem in the Problems tool window.
-
-Code analysis summary
-For more information, refer to Instant analysis of the current file.
-
-The stripes on the scrollbar indicate places where DataGrip found a problem. Hover over a stripe to see a tooltip describing the problem, or click the stripe for quick navigation.
-
-It is normal to see many stripes while you are working on a file. Many of these errors, warnings, and suggestions are eventually resolved as you complete the code. Should any errors remain when you feel your code is complete, we recommend that you explore and resolve them before compiling your project.
-
-The different colors of stripes indicate the severity of the problems from an error marked in red to a TODO comment marked in blue, but you can change the displayed colors if you need. For more information, refer to Change inspection severity.
-
-Use lens mode﻿
-Lens mode lets you preview your code without scrolling to it. It is available by default when you hover over the editor scrollbar. The preview shows code highlighting, including warnings and errors, which can be helpful when you are working with large files.
-
-To disable lens mode, right-click the editor scrollbar and clear the Show code lens on scrollbar hover checkbox in the context menu.
-
-Alternatively, in the Settings dialog (CtrlAlt
-0S
-) , go to Editor | General | Appearance and clear the Show code lens on scrollbar hover checkbox.
-
-Editor tabs﻿
-You can close, hide, and detach editor tabs. Every time you open a file for editing, a tab with its name is added next to the active editor tab.
-
-Go to Window | Editor Tabs to see what additional actions you can perform with the editor tabs. For example, Close Tabs to the Left or Close Tabs to the Right.
-
-You can use the tab's context menu for the same purpose or the additional context menu located in the editor.
-
 To configure the settings for editor tabs, use the Settings | Editor | General | Editor Tabs page. Alternatively, right-click a tab and select Configure Editor Tabs… from the list of options.
 
 Open or close tabs﻿
