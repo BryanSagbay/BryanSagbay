@@ -1,14 +1,4 @@
-. DataGrip hides all windows except the active editor.
-
-You can maximize a split screen as well. In this case, the active screen is maximized, and other screens are moved aside.
-
-Switch the focus from a window to the editor﻿
-Press Esc. DataGrip moves the focus from any window to the active editor.
-
-Return to the editor from the command-line terminal﻿
-This functionality relies on the Terminal plugin, which is bundled and enabled in DataGrip by default. If the relevant features are not available, make sure that you did not disable the plugin. For more information, refer to Open plugin settings.
-
-Press Alt
+ress Alt
 F12
 . DataGrip closes the terminal window.
 
