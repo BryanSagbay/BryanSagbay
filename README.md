@@ -1,13 +1,3 @@
-The gutter shows line numbers, annotations, and context-dependent action icons.
-
-Tabs show the names of the currently opened files.
-
-Navigation﻿
-You can use various shortcuts to switch between the editor and different tool windows, change the editor size, switch focus, or return to the original layout.
-
-Maximize editor pane﻿
-In the editor, press CtrlShift
-F12
 . DataGrip hides all windows except the active editor.
 
 You can maximize a split screen as well. In this case, the active screen is maximized, and other screens are moved aside.
