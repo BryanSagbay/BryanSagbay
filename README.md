@@ -1,11 +1,3 @@
-Editor basics﻿
-Last modified: 22 October 2026
-Controls reference of a query console: Query console
-
-Controls reference of a data editor (in the table form): Data editor
-
-The DataGrip editor is the main part of the IDE that you use to create, read, and modify code.
-
 The editor consists of the following areas:
 
 Editor details
