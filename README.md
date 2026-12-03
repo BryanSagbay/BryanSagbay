@@ -1,17 +1,3 @@
-
-
-In the Switch menu, select the option you need and press Enter. Use the same shortcut Ctrl
-0`
- to undo your changes.
-
-You can adjust the color scheme settings, including the High contrast color scheme for people with eyesight deficiency, in Settings | Editor | Color Scheme. To adjust the keymap settings, go to Settings | Keymap.
-
-Jump to the navigation bar﻿
-Press AltHome.
-
-Scrollbar﻿
-When you work with code in the editor, DataGrip displays code analysis results, that include errors and warnings, on the scrollbar. You can check whether your code has issues and quickly navigate to them.
-
 The top of the scrollbar has the Inspections widget that gives you a brief summary of the code problems. Click the widget to get more information on each detected problem in the Problems tool window.
 
 Code analysis summary
