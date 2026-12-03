@@ -1,16 +1,4 @@
-Use the switcher for navigation﻿
-To jump between the opened files and tool windows with the switcher, press CtrlTab.
 
-Keep Ctrl pressed to leave the switcher popup open.
-
-Press Tab to move between elements. Press Backspace to remove the selected file from the list and close it in the editor.
-
-Change the IDE appearance﻿
-You can switch between schemes, keymaps, and viewing modes.
-
-Press Ctrl
-0`
-.
 
 In the Switch menu, select the option you need and press Enter. Use the same shortcut Ctrl
 0`
