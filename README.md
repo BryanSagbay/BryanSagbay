@@ -1,22 +1,3 @@
-To configure the settings for editor tabs, use the Settings | Editor | General | Editor Tabs page. Alternatively, right-click a tab and select Configure Editor Tabs… from the list of options.
-
-Open or close tabs﻿
-To close all opened tabs, select Window | Editor Tabs | Close All Tabs from the main menu.
-
-To close all inactive tabs, press Alt and click the Close button on the active tab. In this case, only the active tab stays open.
-
-To close all tabs except the active one and the pinned tabs, right-click any tab and select Close Other Tabs.
-
-To close only the active tab, press Ctrl
-F4
-. You can also click the mouse's wheel button anywhere on a tab to close it.
-
-To reopen the closed tab, right-click any tab and select Reopen Closed Tab from the context menu.
-
-To open a new tab and place it to the right of all opened tabs, select Open new tabs at the end in the tab settings.
-
-
-
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
