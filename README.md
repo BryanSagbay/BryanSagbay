@@ -1,14 +1,3 @@
-ress Alt
-F12
-. DataGrip closes the terminal window.
-
-If you need to keep the terminal window open when you switch back to the active editor, press CtrlTab.
-
-Jump to the last active window﻿
-Press 
-F12
-.
-
 Use the switcher for navigation﻿
 To jump between the opened files and tool windows with the switcher, press CtrlTab.
 
