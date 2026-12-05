@@ -1,4 +1,3 @@
-icrosoft SQL Server es un sistema de gestión de base de datos relacional, desarrollado por la empresa Microsoft.
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
