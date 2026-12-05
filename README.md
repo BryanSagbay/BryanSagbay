@@ -1,6 +1,3 @@
-• Enterprise: Para cargas críticas, alta disponibilidad y máximo rendimiento empresarial.
-• Standard: Para aplicaciones empresariales medianas o pequeñas con funciones principales.
-• Developer: Gratuita para desarrollo y pruebas (no para producción), con funciones equivalentes a Enterprise.
 • Express: Gratuita para aprendizaje, escritorio, web y servidores pequeños (con límites de recursos y tamaño de base de datos).
 Puedes revisar las opciones oficiales en Microsoft SQL Server o descargar instaladores y herramientas desde Descargas de SQL Server.
 ¿Qué necesitas hacer con SQL Server? Por ejemplo, puedo ayudarte con:
