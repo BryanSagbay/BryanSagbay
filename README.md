@@ -1,9 +1,4 @@
 
-sql
-SELECT country, COUNT(*) AS customer_count
-FROM customers
-GROUP BY country;
-Usa el código con precaución.
 Join two tables (INNER JOIN):
 sql
 SELECT orders.order_id, customers.name, orders.total
