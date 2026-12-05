@@ -1,7 +1,3 @@
-Características principales
-
-• Lenguaje y transacciones: Soporta T-SQL, transacciones ACID, procedimientos almacenados, vistas, funciones y disparadores.
-• Novedades de SQL Server 2025: Incluye funciones de inteligencia artificial (búsqueda semántica, texto completo y vectores), JSON nativo, soporte REST, expresiones regulares (RegEx), autenticación Entra y bloqueo optimizado.
 • Ecosistema y herramientas: Se administra habitualmente con SQL Server Management Studio (SSMS) o la extensión MSSQL para Visual Studio Code, e incluye herramientas como Power BI Report Server y servicios de integración, análisis y reportes.
 
 Ediciones principales
