@@ -1,3 +1,22 @@
+Microsoft SQL Server es un sistema de gestión de bases de datos relacionales (RDBMS) desarrollado por Microsoft que utiliza Transact-SQL (T-SQL) para almacenar, consultar y administrar datos. Funciona tanto en entornos locales (Windows, Linux y contenedores Docker) como en la nube.
+
+Características principales
+
+• Lenguaje y transacciones: Soporta T-SQL, transacciones ACID, procedimientos almacenados, vistas, funciones y disparadores.
+• Novedades de SQL Server 2025: Incluye funciones de inteligencia artificial (búsqueda semántica, texto completo y vectores), JSON nativo, soporte REST, expresiones regulares (RegEx), autenticación Entra y bloqueo optimizado.
+• Ecosistema y herramientas: Se administra habitualmente con SQL Server Management Studio (SSMS) o la extensión MSSQL para Visual Studio Code, e incluye herramientas como Power BI Report Server y servicios de integración, análisis y reportes.
+
+Ediciones principales
+
+• Enterprise: Para cargas críticas, alta disponibilidad y máximo rendimiento empresarial.
+• Standard: Para aplicaciones empresariales medianas o pequeñas con funciones principales.
+• Developer: Gratuita para desarrollo y pruebas (no para producción), con funciones equivalentes a Enterprise.
+• Express: Gratuita para aprendizaje, escritorio, web y servidores pequeños (con límites de recursos y tamaño de base de datos).
+Puedes revisar las opciones oficiales en Microsoft SQL Server o descargar instaladores y herramientas desde Descargas de SQL Server.
+¿Qué necesitas hacer con SQL Server? Por ejemplo, puedo ayudarte con:
+• Instalación o elección de edición según tu sistema operativo o proyecto
+• Consultas o diseño de bases de datos en T-SQL
+• Administración, respaldos o migración de datos
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
