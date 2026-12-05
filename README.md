@@ -1,9 +1,4 @@
-SQL (Structured Query Language) examples range from basic queries that read or change table data to more advanced commands for reporting and combining tables. 
 
-LearnSQL.com
- +2
-Reading and Filtering Data
-Get all rows and columns:
 sql
 SELECT * FROM customers;
 Usa el código con precaución.
