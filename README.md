@@ -1,7 +1,3 @@
-
-• Instalación o elección de edición según tu sistema operativo o proyecto
-• Consultas o diseño de bases de datos en T-SQL
-• Administración, respaldos o migración de datos
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
