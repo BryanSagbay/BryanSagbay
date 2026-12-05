@@ -1,8 +1,4 @@
 
-Join two tables (INNER JOIN):
-sql
-SELECT orders.order_id, customers.name, orders.total
-FROM orders
 INNER JOIN customers ON orders.customer_id = customers.id;
 Usa el código con precaución.
 For hands-on practice, you can try runnable snippets in the W3Schools SQL Examples editor or browse beginner queries in the LearnSQL 20 Basic SQL Query Examples guide. On r/SQL on Reddit, multiple users noted using window functions like NTH_VALUE for real-world reporting tasks such as ranking or pulling top items per order. 
