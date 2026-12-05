@@ -1,9 +1,5 @@
 
-INSERT INTO customers (name, city, country)
-VALUES ('Samira Patel', 'Toronto', 'Canada');
-Usa el código con precaución.
-Update existing values:
-sql
+
 UPDATE customers
 SET city = 'Ottawa'
 WHERE name = 'Samira Patel';
