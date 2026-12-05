@@ -1,3 +1,53 @@
+SQL (Structured Query Language) examples range from basic queries that read or change table data to more advanced commands for reporting and combining tables. 
+
+LearnSQL.com
+ +2
+Reading and Filtering Data
+Get all rows and columns:
+sql
+SELECT * FROM customers;
+Usa el código con precaución.
+Filter rows with WHERE and sort with ORDER BY:
+sql
+SELECT name, city FROM customers
+WHERE country = 'Canada'
+ORDER BY name ASC;
+Usa el código con precaución.
+Adding, Updating, and Deleting Data
+Insert a new record:
+sql
+INSERT INTO customers (name, city, country)
+VALUES ('Samira Patel', 'Toronto', 'Canada');
+Usa el código con precaución.
+Update existing values:
+sql
+UPDATE customers
+SET city = 'Ottawa'
+WHERE name = 'Samira Patel';
+Usa el código con precaución.
+Delete specific rows:
+sql
+DELETE FROM customers
+WHERE name = 'Samira Patel';
+Usa el código con precaución.
+Summaries and Combining Tables
+Count and group records (COUNT and GROUP BY):
+sql
+SELECT country, COUNT(*) AS customer_count
+FROM customers
+GROUP BY country;
+Usa el código con precaución.
+Join two tables (INNER JOIN):
+sql
+SELECT orders.order_id, customers.name, orders.total
+FROM orders
+INNER JOIN customers ON orders.customer_id = customers.id;
+Usa el código con precaución.
+For hands-on practice, you can try runnable snippets in the W3Schools SQL Examples editor or browse beginner queries in the LearnSQL 20 Basic SQL Query Examples guide. On r/SQL on Reddit, multiple users noted using window functions like NTH_VALUE for real-world reporting tasks such as ranking or pulling top items per order. 
+
+W3Schools
+ +2
+
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
