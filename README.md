@@ -1,10 +1,5 @@
 
-sql
-SELECT * FROM customers;
-Usa el código con precaución.
-Filter rows with WHERE and sort with ORDER BY:
-sql
-SELECT name, city FROM customers
+me, city FROM customers
 WHERE country = 'Canada'
 ORDER BY name ASC;
 Usa el código con precaución.
