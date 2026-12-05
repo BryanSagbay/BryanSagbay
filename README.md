@@ -1,9 +1,4 @@
 
-DELETE FROM customers
-WHERE name = 'Samira Patel';
-Usa el código con precaución.
-Summaries and Combining Tables
-Count and group records (COUNT and GROUP BY):
 sql
 SELECT country, COUNT(*) AS customer_count
 FROM customers
