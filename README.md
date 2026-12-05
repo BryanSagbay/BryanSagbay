@@ -1,6 +1,4 @@
-• Express: Gratuita para aprendizaje, escritorio, web y servidores pequeños (con límites de recursos y tamaño de base de datos).
-Puedes revisar las opciones oficiales en Microsoft SQL Server o descargar instaladores y herramientas desde Descargas de SQL Server.
-¿Qué necesitas hacer con SQL Server? Por ejemplo, puedo ayudarte con:
+
 • Instalación o elección de edición según tu sistema operativo o proyecto
 • Consultas o diseño de bases de datos en T-SQL
 • Administración, respaldos o migración de datos
