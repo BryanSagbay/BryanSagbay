@@ -1,11 +1,4 @@
 
-
-UPDATE customers
-SET city = 'Ottawa'
-WHERE name = 'Samira Patel';
-Usa el código con precaución.
-Delete specific rows:
-sql
 DELETE FROM customers
 WHERE name = 'Samira Patel';
 Usa el código con precaución.
