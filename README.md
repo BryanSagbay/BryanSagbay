@@ -1,11 +1,4 @@
 
-me, city FROM customers
-WHERE country = 'Canada'
-ORDER BY name ASC;
-Usa el código con precaución.
-Adding, Updating, and Deleting Data
-Insert a new record:
-sql
 INSERT INTO customers (name, city, country)
 VALUES ('Samira Patel', 'Toronto', 'Canada');
 Usa el código con precaución.
