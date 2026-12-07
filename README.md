@@ -1,5 +1,3 @@
-server-y-para-qu%C3%A9-sirve), [2] (https://www.youtube.com/watch?v=lBvBSWO9kn4&t=328), [3] (https://www.microsoft.com/es/sql-server), [4] (https://www.microsoft.com/es/sql-server/sql-server-downloads)
-Si buscas instalarlo o probarlo, puedes revisar las opciones oficiales en Descargas de SQL Server o consultar su panorama general en Microsoft SQL Server. [1] (https://www.microsoft.com/es/sql-server/sql-server-downloads), [2] (https://www.microsoft.com/es/sql-server)
 ¿Qué necesitas hacer con SQL Server ahora mismo? Por ejemplo:
 • Instalarlo y configurarlo (en Windows, Linux o Docker)
 • Escribir o consultar T-SQL (tablas, joins, procedimientos, optimización)
