@@ -1,15 +1,4 @@
-
-
-LearnSQL.com
- +1
-sql
-SELECT name, email
-FROM customers
-WHERE country = 'Canada'
-ORDER BY name ASC;
-Usa el código con precaución.
-2. Adding New Data (INSERT)
-Add a new row into an existing table: 
+ 
 
 Indeed
  +1
