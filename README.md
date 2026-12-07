@@ -1,13 +1,3 @@
-Indeed
- +1
-sql
-CREATE TABLE employees (
-    employee_id INT PRIMARY KEY,
-    full_name VARCHAR(100),
-    hire_date DATE
-);
-Usa el código con precaución.
-You can test these commands live in the W3Schools SQL Examples editor or browse more beginner queries in the LearnSQL 20 Basic SQL Query Examples guide. In a Reddit r/SQL thread, multiple users also shared real-world work examples involving window functions like NTH_VALUE to pivot top items or track latest inventory states. 
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
