@@ -1,11 +1,4 @@
- 
 
-Indeed
- +1
-sql
-INSERT INTO products (product_name, price)
-VALUES ('Wireless Mouse', 29.99);
-Usa el código con precaución.
 3. Updating Existing Data (UPDATE)
 Change values in matching rows (always include a WHERE clause unless you want to update every row): 
 
