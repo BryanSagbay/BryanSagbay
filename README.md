@@ -1,11 +1,4 @@
 
-3. Updating Existing Data (UPDATE)
-Change values in matching rows (always include a WHERE clause unless you want to update every row): 
-
-YouTube
-·Data Geek is my name
- +1
-sql
 UPDATE products
 SET price = 24.99
 WHERE product_name = 'Wireless Mouse';
