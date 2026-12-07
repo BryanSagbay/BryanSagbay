@@ -1,5 +1,4 @@
-• Enterprise: Máximo rendimiento, seguridad y alta disponibilidad para cargas críticas.
-• Standard: Funciones principales para aplicaciones departamentales y medianas empresas.
+
 • Developer: Gratuita con funciones de nivel empresarial, pensada solo para desarrollo y pruebas (no para producción).
 • Express: Gratuita y ligera, ideal para aprender o para aplicaciones pequeñas con límites de recursos. [1] (https://intelequia.com/es/blog/post/qu%C3%A9-es-microsoft-sql-server-y-para-qu%C3%A9-sirve), [2] (https://www.youtube.com/watch?v=lBvBSWO9kn4&t=328), [3] (https://www.microsoft.com/es/sql-server), [4] (https://www.microsoft.com/es/sql-server/sql-server-downloads)
 Si buscas instalarlo o probarlo, puedes revisar las opciones oficiales en Descargas de SQL Server o consultar su panorama general en Microsoft SQL Server. [1] (https://www.microsoft.com/es/sql-server/sql-server-downloads), [2] (https://www.microsoft.com/es/sql-server)
