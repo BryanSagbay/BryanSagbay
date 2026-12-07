@@ -1,8 +1,3 @@
-
-• Ecosistema y herramientas: Se administra habitualmente con SQL Server Management Studio (SSMS) o la extensión de MSSQL para Visual Studio Code, y se integra con herramientas de análisis y reporting comoPower BI o servicios de BI. [1] (https://www.microsoft.com/es/sql-server/sql-server-downloads), [2] (https://es.wikipedia.org/wiki/Microsoft_SQL_Server)
-
-Ediciones habituales
-
 • Enterprise: Máximo rendimiento, seguridad y alta disponibilidad para cargas críticas.
 • Standard: Funciones principales para aplicaciones departamentales y medianas empresas.
 • Developer: Gratuita con funciones de nivel empresarial, pensada solo para desarrollo y pruebas (no para producción).
