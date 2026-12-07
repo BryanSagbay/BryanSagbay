@@ -1,6 +1,3 @@
-• Escribir o consultar T-SQL (tablas, joins, procedimientos, optimización)
-• Elegir una edición o arquitectura (local, Express/Developer o en la nube)
-
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
