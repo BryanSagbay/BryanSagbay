@@ -1,10 +1,5 @@
 
-UPDATE products
-SET price = 24.99
-WHERE product_name = 'Wireless Mouse';
-Usa el código con precaución.
-4. Deleting Data (DELETE)
-Remove specific rows from a table: 
+ 
 
 YouTube
 ·Data Geek is my name
