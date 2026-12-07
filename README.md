@@ -1,10 +1,5 @@
 
-DELETE FROM orders
-WHERE status = 'Cancelled';
-Usa el código con precaución.
-5. Combining Tables and Summarizing (JOIN, GROUP BY)
-Link related tables together and calculate group totals: 
-
+DELET
 LearnSQL.com
  +2
 sql
