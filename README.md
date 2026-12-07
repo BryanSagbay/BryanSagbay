@@ -1,9 +1,4 @@
-Common SQL (Structured Query Language) examples include queries that read, insert, update, delete, or structure data in a relational database. 
 
-Amazon Web Services (AWS)
- +2
-1. Reading and Filtering Data (SELECT, WHERE, ORDER BY)
-Pull specific columns or rows from a table and sort the results: 
 
 LearnSQL.com
  +1
