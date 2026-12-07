@@ -1,5 +1,3 @@
-¿Qué necesitas hacer con SQL Server ahora mismo? Por ejemplo:
-• Instalarlo y configurarlo (en Windows, Linux o Docker)
 • Escribir o consultar T-SQL (tablas, joins, procedimientos, optimización)
 • Elegir una edición o arquitectura (local, Express/Developer o en la nube)
 
