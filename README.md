@@ -1,10 +1,4 @@
 
- 
-
-YouTube
-·Data Geek is my name
- +1
-sql
 DELETE FROM orders
 WHERE status = 'Cancelled';
 Usa el código con precaución.
