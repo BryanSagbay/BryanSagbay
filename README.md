@@ -1,8 +1,3 @@
-Novedades de SQL Server 2025: Incorpora funciones de IA (búsqueda semántica, vectores, integración con frameworks de IA), JSON nativo, REST, RegEx y conectividad con la nube y OneLake/Fabric. 
-
-Microsoft
-Ecosistema y herramientas: Se administra habitualmente con SQL Server Management Studio (SSMS) o la extensión de MSSQL para Visual Studio Code, y se integra con herramientas de análisis y reporting como Power BI o servicios de BI. 
-
 Microsoft
  +1
 Ediciones habituales
