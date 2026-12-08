@@ -1,3 +1,39 @@
+
+Microsoft
+https://www.microsoft.com › sql-server-downloads
+Empieza descargando Microsoft SQL Server. Elige la versión de prueba, la edición, la herramienta o el conector de SQL Server que satisfaga mejor tus ...
+Visión general creada por IA
+Microsoft SQL Server es un sistema de gestión de bases de datos relacionales (RDBMS) desarrollado por Microsoft que almacena y administra datos mediante Transact-SQL (T-SQL). Funciona tanto en servidores locales (Windows, Linux y Docker) como en la nube y entornos híbridos. 
+
+Microsoft
+ +3
+Características principales
+Lenguaje y motor: Usa T-SQL, soporta transacciones ACID, procedimientos almacenados, vistas, índices y funciones. 
+
+Wikipedia
+ +1
+Novedades de SQL Server 2025: Incorpora funciones de IA (búsqueda semántica, vectores, integración con frameworks de IA), JSON nativo, REST, RegEx y conectividad con la nube y OneLake/Fabric. 
+
+Microsoft
+Ecosistema y herramientas: Se administra habitualmente con SQL Server Management Studio (SSMS) o la extensión de MSSQL para Visual Studio Code, y se integra con herramientas de análisis y reporting como Power BI o servicios de BI. 
+
+Microsoft
+ +1
+Ediciones habituales
+Enterprise: Máximo rendimiento, seguridad y alta disponibilidad para cargas críticas.
+Standard: Funciones principales para aplicaciones departamentales y medianas empresas.
+Developer: Gratuita con funciones de nivel empresarial, pensada solo para desarrollo y pruebas (no para producción).
+Express: Gratuita y ligera, ideal para aprender o para aplicaciones pequeñas con límites de recursos. 
+
+Intelequia
+ +3
+Si buscas instalarlo o probarlo, puedes revisar las opciones oficiales en Descargas de SQL Server o consultar su panorama general en Microsoft SQL Server. 
+¿Qué necesitas hacer con SQL Server ahora mismo? Por ejemplo:
+Instalarlo y configurarlo (en Windows, Linux o Docker)
+Escribir o consultar T-SQL (tablas, joins, procedimientos, optimización)
+Elegir una edición o arquitectura (local, Express/Developer o en la nube)
+
+
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
