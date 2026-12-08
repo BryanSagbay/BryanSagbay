@@ -1,5 +1,3 @@
-
-Escribir o consultar T-SQL (tablas, joins, procedimientos, optimización)
 Elegir una edición o arquitectura (local, Express/Developer o en la nube)
 
 
