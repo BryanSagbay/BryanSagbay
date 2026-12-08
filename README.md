@@ -1,8 +1,3 @@
-
-Microsoft
-https://www.microsoft.com › sql-server-downloads
-Empieza descargando Microsoft SQL Server. Elige la versión de prueba, la edición, la herramienta o el conector de SQL Server que satisfaga mejor tus ...
-Visión general creada por IA
 Microsoft SQL Server es un sistema de gestión de bases de datos relacionales (RDBMS) desarrollado por Microsoft que almacena y administra datos mediante Transact-SQL (T-SQL). Funciona tanto en servidores locales (Windows, Linux y Docker) como en la nube y entornos híbridos. 
 
 Microsoft
