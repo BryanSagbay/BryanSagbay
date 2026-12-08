@@ -1,5 +1,3 @@
-Microsoft SQL Server es un sistema de gestión de bases de datos relacionales (RDBMS) desarrollado por Microsoft que almacena y administra datos mediante Transact-SQL (T-SQL). Funciona tanto en servidores locales (Windows, Linux y Docker) como en la nube y entornos híbridos. 
-
 Microsoft
  +3
 Características principales
