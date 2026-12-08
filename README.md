@@ -1,10 +1,3 @@
-Microsoft
- +3
-Características principales
-Lenguaje y motor: Usa T-SQL, soporta transacciones ACID, procedimientos almacenados, vistas, índices y funciones. 
-
-Wikipedia
- +1
 Novedades de SQL Server 2025: Incorpora funciones de IA (búsqueda semántica, vectores, integración con frameworks de IA), JSON nativo, REST, RegEx y conectividad con la nube y OneLake/Fabric. 
 
 Microsoft
