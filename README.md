@@ -1,7 +1,4 @@
-Intelequia
- +3
-Si buscas instalarlo o probarlo, puedes revisar las opciones oficiales en Descargas de SQL Server o consultar su panorama general en Microsoft SQL Server. 
-¿Qué necesitas hacer con SQL Server ahora mismo? Por ejemplo:
+
 Instalarlo y configurarlo (en Windows, Linux o Docker)
 Escribir o consultar T-SQL (tablas, joins, procedimientos, optimización)
 Elegir una edición o arquitectura (local, Express/Developer o en la nube)
