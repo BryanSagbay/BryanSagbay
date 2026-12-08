@@ -1,11 +1,3 @@
-Microsoft
- +1
-Ediciones habituales
-Enterprise: Máximo rendimiento, seguridad y alta disponibilidad para cargas críticas.
-Standard: Funciones principales para aplicaciones departamentales y medianas empresas.
-Developer: Gratuita con funciones de nivel empresarial, pensada solo para desarrollo y pruebas (no para producción).
-Express: Gratuita y ligera, ideal para aprender o para aplicaciones pequeñas con límites de recursos. 
-
 Intelequia
  +3
 Si buscas instalarlo o probarlo, puedes revisar las opciones oficiales en Descargas de SQL Server o consultar su panorama general en Microsoft SQL Server. 
