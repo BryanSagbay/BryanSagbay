@@ -1,10 +1,4 @@
 
-SELECT FirstName, Department 
-FROM Employees 
-WHERE Department = 'Marketing';
-Usa el código con precaución.
-4. UPDATE (Modify Data)
-Changes existing records in a table. Always include a WHERE clause so you don't accidentally overwrite every row. 
 
 DbVisualizer
  +1
