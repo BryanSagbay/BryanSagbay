@@ -1,8 +1,3 @@
-sql
-DELETE FROM Employees 
-WHERE EmployeeID = 1;
-Usa el código con precaución.
-(Note: If you are focusing purely on data analysis rather than database management, the 5 essential query clauses to learn first are SELECT, WHERE, JOIN, GROUP BY, and ORDER BY.) 
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
