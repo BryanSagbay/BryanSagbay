@@ -1,9 +1,4 @@
 
-Creates a new table or database structure and defines its columns and data types. 
-
-SitePoint
- +1
-sql
 CREATE TABLE Employees (
     EmployeeID INT PRIMARY KEY,
     FirstName VARCHAR(50),
