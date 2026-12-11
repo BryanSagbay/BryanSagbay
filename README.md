@@ -1,3 +1,62 @@
+The 5 basic SQL queries (often referred to as core commands or CRUD operations plus table creation) are SELECT, INSERT, UPDATE, DELETE, and CREATE. 
+
+TO THE NEW
+ +1
+These five commands allow you to build a database table and manage the data inside it. 
+
+GeeksforGeeks
+ +1
+1. CREATE (Build a Table)
+Creates a new table or database structure and defines its columns and data types. 
+
+SitePoint
+ +1
+sql
+CREATE TABLE Employees (
+    EmployeeID INT PRIMARY KEY,
+    FirstName VARCHAR(50),
+    Department VARCHAR(50)
+);
+Usa el código con precaución.
+2. INSERT (Add Data)
+Adds new rows of data into an existing table. 
+
+DbVisualizer
+sql
+INSERT INTO Employees (EmployeeID, FirstName, Department)
+VALUES (1, 'Jane', 'Marketing');
+Usa el código con precaución.
+3. SELECT (Read Data)
+Retrieves specific columns or all records from a table. (This is often paired with clauses like WHERE, GROUP BY, ORDER BY, and JOIN to filter and organize data.) 
+
+YouTube
+·Uplatz
+ +3
+sql
+SELECT FirstName, Department 
+FROM Employees 
+WHERE Department = 'Marketing';
+Usa el código con precaución.
+4. UPDATE (Modify Data)
+Changes existing records in a table. Always include a WHERE clause so you don't accidentally overwrite every row. 
+
+DbVisualizer
+ +1
+sql
+UPDATE Employees 
+SET Department = 'Sales' 
+WHERE EmployeeID = 1;
+Usa el código con precaución.
+5. DELETE (Remove Data)
+Removes specific rows from a table based on a condition. 
+
+DbVisualizer
+ +1
+sql
+DELETE FROM Employees 
+WHERE EmployeeID = 1;
+Usa el código con precaución.
+(Note: If you are focusing purely on data analysis rather than database management, the 5 essential query clauses to learn first are SELECT, WHERE, JOIN, GROUP BY, and ORDER BY.) 
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
