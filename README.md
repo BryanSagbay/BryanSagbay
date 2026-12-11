@@ -1,13 +1,3 @@
-
-UPDATE Employees 
-SET Department = 'Sales' 
-WHERE EmployeeID = 1;
-Usa el código con precaución.
-5. DELETE (Remove Data)
-Removes specific rows from a table based on a condition. 
-
-DbVisualizer
- +1
 sql
 DELETE FROM Employees 
 WHERE EmployeeID = 1;
