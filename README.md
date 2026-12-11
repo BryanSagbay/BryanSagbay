@@ -1,9 +1,4 @@
 
-These five commands allow you to build a database table and manage the data inside it. 
-
-GeeksforGeeks
- +1
-1. CREATE (Build a Table)
 Creates a new table or database structure and defines its columns and data types. 
 
 SitePoint
