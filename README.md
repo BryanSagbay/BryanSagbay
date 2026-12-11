@@ -1,4 +1,4 @@
-Puede seguir en contacto con el asesor a cargo de su caso y agregar información aquí. Una vez enviada aparecerá en el historial de comunicación ubicado en la parte inferior. Se le solicitará agregar información faltante, documentos adjuntos o se le comunicará la gestión de su caso en esta página.
+
 Si no está de acuerdo con la resolución de su caso, por favor escriba en el campo de Seguimiento y envíenos sus comentarios.
 <div align="center">
  <!-- TYPING ANIMATION -->
