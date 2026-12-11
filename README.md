@@ -1,7 +1,4 @@
-The 5 basic SQL queries (often referred to as core commands or CRUD operations plus table creation) are SELECT, INSERT, UPDATE, DELETE, and CREATE. 
 
-TO THE NEW
- +1
 These five commands allow you to build a database table and manage the data inside it. 
 
 GeeksforGeeks
