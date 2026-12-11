@@ -1,10 +1,4 @@
 
-Retrieves specific columns or all records from a table. (This is often paired with clauses like WHERE, GROUP BY, ORDER BY, and JOIN to filter and organize data.) 
-
-YouTube
-·Uplatz
- +3
-sql
 SELECT FirstName, Department 
 FROM Employees 
 WHERE Department = 'Marketing';
