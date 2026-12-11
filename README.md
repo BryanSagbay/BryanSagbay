@@ -1,8 +1,4 @@
 
-
-DbVisualizer
- +1
-sql
 UPDATE Employees 
 SET Department = 'Sales' 
 WHERE EmployeeID = 1;
