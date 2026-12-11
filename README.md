@@ -1,9 +1,3 @@
-
-Usa el código con precaución.
-2. INSERT (Add Data)
-Adds new rows of data into an existing table. 
-
-DbVisualizer
 sql
 INSERT INTO Employees (EmployeeID, FirstName, Department)
 VALUES (1, 'Jane', 'Marketing');
