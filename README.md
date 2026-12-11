@@ -1,5 +1,3 @@
-
-Si no está de acuerdo con la resolución de su caso, por favor escriba en el campo de Seguimiento y envíenos sus comentarios.
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
