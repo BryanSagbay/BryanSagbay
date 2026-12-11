@@ -1,8 +1,4 @@
-sql
-INSERT INTO Employees (EmployeeID, FirstName, Department)
-VALUES (1, 'Jane', 'Marketing');
-Usa el código con precaución.
-3. SELECT (Read Data)
+
 Retrieves specific columns or all records from a table. (This is often paired with clauses like WHERE, GROUP BY, ORDER BY, and JOIN to filter and organize data.) 
 
 YouTube
