@@ -1,9 +1,4 @@
 
-CREATE TABLE Employees (
-    EmployeeID INT PRIMARY KEY,
-    FirstName VARCHAR(50),
-    Department VARCHAR(50)
-);
 Usa el código con precaución.
 2. INSERT (Add Data)
 Adds new rows of data into an existing table. 
