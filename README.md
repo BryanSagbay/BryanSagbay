@@ -1,7 +1,3 @@
-The database downloads and samples are in the SQL Server samples GitHub repository.
-
-WideWorldImporters readme and samples on GitHub.
-
 Tutorial: Load WideWorldImportersDW to Azure Synapse Analytics
 
 AdventureWorks sample database
