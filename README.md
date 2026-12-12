@@ -1,27 +1,3 @@
-
-Explore SQL Server 2025 capabilities - Training
-
-Explore SQL Server 2025 capabilities
-
-Certification
-
-Microsoft Certified: Azure Database Administrator Associate - Certifications
-
-Administer an SQL Server database infrastructure for cloud, on-premises and hybrid relational databases using the Microsoft PaaS relational database offerings.
-
-Last updated on 07/20/2026
-In this article
-SQL samples repository
-WideWorldImporters sample database
-AdventureWorks sample database
-Azure samples and templates
-Was this page helpful?
-
-
-
-AI Disclaimer
-Previous Versions
-Blog
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
