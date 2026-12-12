@@ -1,9 +1,3 @@
-Azure samples
-Azure Quickstart Templates
-Reading mode disabled
-Additional resources
-Documentation
-
 AdventureWorks Sample Databases - SQL Server
 
 Follow these instructions to download and install AdventureWorks sample databases to SQL Server.
