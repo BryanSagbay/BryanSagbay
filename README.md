@@ -1,3 +1,23 @@
+Common examples of SQL include SELECT queries to read data, INSERT statements to add rows, UPDATE statements to change values, and DELETE statements to remove records. 
+
+YouTube
+·Data Geek is my name
+ +2
+Basic Queries and Data Changes
+Read data: SELECT name, price FROM products WHERE price > 20 ORDER BY price DESC; pulls specific columns, filters rows, and sorts results.
+Add a row: INSERT INTO customers (name, email) VALUES ('Alex Rivera', 'alex@example.com'); puts a new record into a table.
+Update a row: UPDATE products SET price = 25 WHERE id = 104; edits existing data (always include a WHERE clause so you don't update every row).
+Delete a row: DELETE FROM orders WHERE status = 'cancelled'; removes matching rows from a table. 
+
+LearnSQL.com
+ +5
+Summaries and Combining Tables
+Group and count: SELECT department, COUNT(*) FROM employees GROUP BY department; groups rows and counts how many belong to each group.
+Join tables: SELECT orders.id, customers.name FROM orders JOIN customers ON orders.customer_id = customers.id; combines related rows from two tables. 
+
+Amazon Web Services (AWS)
+ +2
+You can test these in a live browser editor on W3Schools SQL Examples or browse more starter queries in LearnSQL.com's 20 Basic SQL Query Examples. 
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
