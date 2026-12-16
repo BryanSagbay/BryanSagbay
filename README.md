@@ -1,6 +1,4 @@
-
-Summaries and Combining Tables
-Group and count: SELECT department, COUNT(*) FROM employees GROUP BY department; groups rows and counts how many belong to each group.
+epartment, COUNT(*) FROM employees GROUP BY department; groups rows and counts how many belong to each group.
 Join tables: SELECT orders.id, customers.name FROM orders JOIN customers ON orders.customer_id = customers.id; combines related rows from two tables.
 
 
