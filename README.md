@@ -1,9 +1,4 @@
 
-
-YouTube
-·Data Geek is my name
- 
-+2
 Basic Queries and Data Changes
 Read data: SELECT name, price FROM products WHERE price > 20 ORDER BY price DESC; pulls specific columns, filters rows, and sorts results.
 Add a row: INSERT INTO customers (name, email) VALUES ('Alex Rivera', 'alex@example.com'); puts a new record into a table.
