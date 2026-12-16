@@ -1,7 +1,3 @@
- 
-+2
-You can test these in a live browser editor on W3Schools SQL Examples or browse more starter queries in LearnSQL.com's 20 Basic SQL Query Examples.
-
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
