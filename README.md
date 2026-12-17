@@ -1,8 +1,4 @@
-Visión general creada por IA
 
-YouTube
-·Data Geek is my name
- 
 +2
 Basic Queries and Data Changes
 Read data: SELECT name, price FROM products WHERE price > 20 ORDER BY price DESC; pulls specific columns, filters rows, and sorts results.
