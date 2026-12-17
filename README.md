@@ -1,6 +1,4 @@
 Visión general creada por IA
-Common examples of SQL include SELECT queries to read data, INSERT statements to add rows, UPDATE statements to change values, and DELETE statements to remove records.
-
 
 YouTube
 ·Data Geek is my name
