@@ -1,5 +1,4 @@
 
-Update a row: UPDATE products SET price = 25 WHERE id = 104; edits existing data (always include a WHERE clause so you don't update every row).
 Delete a row: DELETE FROM orders WHERE status = 'cancelled'; removes matching rows from a table.
 
 
