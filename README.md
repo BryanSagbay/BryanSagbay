@@ -1,12 +1,4 @@
 
-
-Writing, Updating & Removing Data (DML)
-
-• Insert a row:sql
-INSERT INTO mattress_table (brand_name, cost)
-VALUES ('A', 499);
-Usa el código con precaución.
-• Update existing rows:sql
 UPDATE products
 SET price = 449
 WHERE product_id = 1;
