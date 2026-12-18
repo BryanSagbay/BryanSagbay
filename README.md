@@ -1,9 +1,4 @@
 
-
-• Read specific columns:sql
-SELECT message FROM greetings;
-Usa el código con precaución.
-• Filter and sort rows:sql
 SELECT product_name, price
 FROM products
 WHERE price > 100
