@@ -1,10 +1,4 @@
- is my name
-16m
-10 SQL Queries Every Beginner Should Know (With Real Data ...
-Amazon Web Services (AWS)
-What is SQL? - Structured Query Language (SQL) Explained - AWS
-Structured query language (SQL) is a programming language for storing and processing information in a relational database. You can...
-YouTube·Kevin Stratvert
+
 6m
 SQL Tutorial for Beginners
 OPC Router
