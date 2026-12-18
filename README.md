@@ -1,14 +1,4 @@
 
-SELECT product_name, price
-FROM products
-WHERE price > 100
-ORDER BY price DESC;
-Usa el código con precaución.
-• Join two tables:sql
-SELECT o.order_id, c.customer_name
-FROM orders o
-JOIN customers c ON o.customer_id = c.customer_id;
-Usa el código con precaución.
 
 Writing, Updating & Removing Data (DML)
 
