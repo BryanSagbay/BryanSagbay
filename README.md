@@ -1,16 +1,3 @@
-
-6m
-SQL Tutorial for Beginners
-OPC Router
-What is SQL? Basics, commands and application examples - OPC Router
-SQL commands can be divided into four main categories: - DDL (Data Definition Language): These commands are used to define and cha...
-freeCodeCamp
-The Best SQL Examples - freeCodeCamp
-Write a command to change the password of the user rita from abcd to dfgh ALTER USER rita IDENTIFIED BY dfgh The users rita and an...
-GeeksforGeeks
-Structured Query Language (SQL) - GeeksforGeeks
-# Structured Query Language (SQL) * Structured Query Language (SQL) is the standard language used to interact with relational data...
-
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
