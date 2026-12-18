@@ -1,8 +1,4 @@
 
-• Delete rows (always verify with SELECT first):sql
-DELETE FROM products
-WHERE product_id = 1;
-Usa el código con precaución.
 
 Defining Structure, Access & Transactions
 
