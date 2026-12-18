@@ -1,10 +1,4 @@
 
-
-Defining Structure, Access & Transactions
-
-• DDL (structure): CREATE TABLE greetings (id INT PRIMARY KEY, message VARCHAR(255));, ALTER TABLE, DROP TABLE.
-• DCL (permissions): GRANT SELECT ON inventory TO rita, anny;, REVOKE SELECT ON scott.inventory FROM rita;.
-• TCL (transactions): COMMIT, ROLLBACK, SAVEPOINT.
 For hands-on practice, check out W3Schools SQL Examples for commands that open in an interactive SQL editor, LearnSQL's 20 Basic SQL Query Examples for Beginners for beginner queries with outputs, or freeCodeCamp's SQL Examples for task-based prompts like views and permissions.
 LearnSQL.com
 20 Basic SQL Query Examples for Beginners | LearnSQL.com
