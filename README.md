@@ -1,8 +1,4 @@
 
-UPDATE products
-SET price = 449
-WHERE product_id = 1;
-Usa el código con precaución.
 • Delete rows (always verify with SELECT first):sql
 DELETE FROM products
 WHERE product_id = 1;
