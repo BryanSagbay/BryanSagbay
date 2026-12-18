@@ -1,9 +1,4 @@
-       
-Visión general creada por IA
 
-Common SQL examples are statements for reading, adding, updating, deleting, and structuring data in a relational database—such as SELECT, INSERT, UPDATE, DELETE, and CREATE TABLE.
-
-Reading & Filtering Data (DML)
 
 • Read specific columns:sql
 SELECT message FROM greetings;
