@@ -1,16 +1,3 @@
-
-Usa el código con precaución.
-
-For hands-on practice, check out the interactive [W3Schools SQL Examples](https://www.w3schools.com/sql/sql_examples.asp) [0.7.2], [LearnSQL Query Examples](https://learnsql.com/blog/basic-sql-query-examples/) [0.7.6], or [freeCodeCamp SQL Examples](https://www.freecodecamp.org/news/sql-example/) [0.7.4].
-
-<FollowUp>
-If you want to tailor these examples, let me know:
-* Your **database system** (PostgreSQL, MySQL, SQLite, SQL Server, etc.)
-* Your **goal** (reporting, app queries, schema design)
-
-I can rewrite the queries to match your exact dialect and tables.
-</FollowUp>
-
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
