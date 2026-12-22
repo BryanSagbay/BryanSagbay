@@ -1,7 +1,3 @@
-  SELECT studentID, FullName, sat_score
-  FROM student
-  WHERE (studentID BETWEEN 1 AND 5 OR FullName LIKE '%Maximo%')
-    AND sat_score NOT IN (1000, 1400);
 
 Adding, Updating & Deleting Rows
 
