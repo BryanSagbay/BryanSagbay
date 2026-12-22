@@ -1,7 +1,3 @@
-
-Adding, Updating & Deleting Rows
-
-• Insert a row:sql
 INSERT INTO greetings (id, message) VALUES (1, 'Hello, World!');
 Usa el código con precaución.
 * **Update existing data** (always double-check your `WHERE` clause so you don't overwrite the whole table) [0.7.2, 0.7.7]:
