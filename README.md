@@ -1,7 +1,4 @@
-INSERT INTO greetings (id, message) VALUES (1, 'Hello, World!');
-Usa el código con precaución.
-* **Update existing data** (always double-check your `WHERE` clause so you don't overwrite the whole table) [0.7.2, 0.7.7]:
-  ```sql
+
   UPDATE employees SET role = 'Senior Analyst' WHERE id = 42;
 • Delete rows (preview with SELECT first):sql
 DELETE FROM sessions WHERE expired = true;
