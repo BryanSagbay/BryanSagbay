@@ -1,6 +1,3 @@
-Grouping, Summaries & Joins
-
-• Totals and filtering groups (SUM, COUNT, GROUP BY, HAVING):sql
 SELECT region, SUM(revenue) AS total_sales
 FROM invoices
 GROUP BY region
