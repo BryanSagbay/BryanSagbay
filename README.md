@@ -1,9 +1,3 @@
-
-  UPDATE employees SET role = 'Senior Analyst' WHERE id = 42;
-• Delete rows (preview with SELECT first):sql
-DELETE FROM sessions WHERE expired = true;
-Usa el código con precaución.
-
 Grouping, Summaries & Joins
 
 • Totals and filtering groups (SUM, COUNT, GROUP BY, HAVING):sql
