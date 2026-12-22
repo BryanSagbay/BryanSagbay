@@ -1,12 +1,3 @@
-Common SQL examples are short statements that create tables, pull and filter rows, combine data across tables, and add, update, or delete records.
-
-Reading & Filtering Data
-
-• Grab specific columns:sql
-SELECT first_name, last_name FROM employees ORDER BY last_name;
-Usa el código con precaución.
-* **Filter with conditions (`WHERE`, `IN`, `LIKE`, `BETWEEN`):**
-  ```sql
   SELECT studentID, FullName, sat_score
   FROM student
   WHERE (studentID BETWEEN 1 AND 5 OR FullName LIKE '%Maximo%')
