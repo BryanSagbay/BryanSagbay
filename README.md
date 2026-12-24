@@ -1,12 +1,4 @@
 
-
-• Create a table:sql
-CREATE TABLE notes (
-  note_id INT PRIMARY KEY,
-  body VARCHAR(255)
-);
-Usa el código con precaución.
-
 For hands-on practice, check out the interactive [W3Schools SQL Examples](https://www.w3schools.com/sql/sql_examples.asp) [0.7.2], [LearnSQL Query Examples](https://learnsql.com/blog/basic-sql-query-examples/) [0.7.6], or [freeCodeCamp SQL Examples](https://www.freecodecamp.org/news/sql-example/) [0.7.4].
 
 <FollowUp>
