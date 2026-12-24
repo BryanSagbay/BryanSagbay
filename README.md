@@ -1,9 +1,4 @@
 
-  SELECT c.name, o.total
-  FROM accounts c
-  LEFT JOIN receipts o ON c.id = o.account_id;
-
-Table Setup
 
 • Create a table:sql
 CREATE TABLE notes (
