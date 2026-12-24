@@ -1,12 +1,4 @@
 
-• Totals and filtering groups (SUM, COUNT, GROUP BY, HAVING):sql
-SELECT region, SUM(revenue) AS total_sales
-FROM invoices
-GROUP BY region
-HAVING SUM(revenue) > 10000;
-Usa el código con precaución.
-* **Joining tables (`INNER`, `LEFT`, `RIGHT`, `FULL`):**
-  ```sql
   SELECT c.name, o.total
   FROM accounts c
   LEFT JOIN receipts o ON c.id = o.account_id;
