@@ -1,9 +1,4 @@
 
-CREATE DATABASE test_db;
-CREATE TABLE greetings (
-  id INT PRIMARY KEY,
-  message VARCHAR(255)
-);
 Usa el código con precaución.
 (Data definition commands also include ALTER, DROP, and TRUNCATE.)
 For hands-on practice, check out the W3Schools SQL Examples interactive editor or the LearnSQL 20 Basic SQL Query Examples walkthrough.
