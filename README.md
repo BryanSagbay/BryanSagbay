@@ -1,5 +1,3 @@
-
-For hands-on practice, check out the W3Schools SQL Examples interactive editor or the LearnSQL 20 Basic SQL Query Examples walkthrough.
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
