@@ -1,7 +1,4 @@
-       
-Visión general creada por IA
 
-Examples of SQL are statements used to build, read, change, and remove data in a relational database—starting with SELECT, INSERT, UPDATE, DELETE, and CREATE.
 
 Reading and filtering data
 
