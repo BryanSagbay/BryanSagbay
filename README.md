@@ -1,12 +1,4 @@
 
-
-Reading and filtering data
-
-• Grab everything from a table: SELECT * FROM employees;
-• Filter and sort rows:sql
-SELECT first_name, last_name
-FROM employees
-WHERE department = 'Sales'
 ORDER BY last_name DESC;
 Usa el código con precaución.
 (Uses WHERE to filter and ORDER BY to sort, defaulting to ascending if you omit DESC.)
