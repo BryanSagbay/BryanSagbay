@@ -1,9 +1,4 @@
 
-Combining tables and summarizing
-
-• Join related tables: Use INNER JOIN, LEFT JOIN, RIGHT JOIN, or FULL OUTER JOIN to match rows across tables on a shared column (like customer_id or orderno).
-• Group and aggregate: Combine GROUP BY and HAVING with functions like COUNT(), SUM(), AVG(), MIN(), and MAX() for totals and averages.
-
 Creating structure
 
 • Create a database and table:sql
