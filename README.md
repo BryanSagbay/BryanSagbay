@@ -1,9 +1,4 @@
 
-ORDER BY last_name DESC;
-Usa el código con precaución.
-(Uses WHERE to filter and ORDER BY to sort, defaulting to ascending if you omit DESC.)
-
-Adding, changing, and deleting rows
 
 • Insert a row: INSERT INTO Mattress_table (brand_name, cost) VALUES ('A', '499');
 • Update existing rows: Preview with SELECT first, then run UPDATE with a WHERE clause so you don't overwrite the wrong records.
