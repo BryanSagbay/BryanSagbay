@@ -1,6 +1,4 @@
 
-Usa el código con precaución.
-(Data definition commands also include ALTER, DROP, and TRUNCATE.)
 For hands-on practice, check out the W3Schools SQL Examples interactive editor or the LearnSQL 20 Basic SQL Query Examples walkthrough.
 <div align="center">
  <!-- TYPING ANIMATION -->
