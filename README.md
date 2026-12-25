@@ -1,7 +1,4 @@
 
-Creating structure
-
-• Create a database and table:sql
 CREATE DATABASE test_db;
 CREATE TABLE greetings (
   id INT PRIMARY KEY,
