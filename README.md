@@ -1,9 +1,4 @@
 
-
-• Insert a row: INSERT INTO Mattress_table (brand_name, cost) VALUES ('A', '499');
-• Update existing rows: Preview with SELECT first, then run UPDATE with a WHERE clause so you don't overwrite the wrong records.
-• Remove rows: Use DELETE carefully (ideally after backing up or checking a matching SELECT).
-
 Combining tables and summarizing
 
 • Join related tables: Use INNER JOIN, LEFT JOIN, RIGHT JOIN, or FULL OUTER JOIN to match rows across tables on a shared column (like customer_id or orderno).
