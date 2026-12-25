@@ -1,3 +1,41 @@
+       
+Visión general creada por IA
+
+Examples of SQL are statements used to build, read, change, and remove data in a relational database—starting with SELECT, INSERT, UPDATE, DELETE, and CREATE.
+
+Reading and filtering data
+
+• Grab everything from a table: SELECT * FROM employees;
+• Filter and sort rows:sql
+SELECT first_name, last_name
+FROM employees
+WHERE department = 'Sales'
+ORDER BY last_name DESC;
+Usa el código con precaución.
+(Uses WHERE to filter and ORDER BY to sort, defaulting to ascending if you omit DESC.)
+
+Adding, changing, and deleting rows
+
+• Insert a row: INSERT INTO Mattress_table (brand_name, cost) VALUES ('A', '499');
+• Update existing rows: Preview with SELECT first, then run UPDATE with a WHERE clause so you don't overwrite the wrong records.
+• Remove rows: Use DELETE carefully (ideally after backing up or checking a matching SELECT).
+
+Combining tables and summarizing
+
+• Join related tables: Use INNER JOIN, LEFT JOIN, RIGHT JOIN, or FULL OUTER JOIN to match rows across tables on a shared column (like customer_id or orderno).
+• Group and aggregate: Combine GROUP BY and HAVING with functions like COUNT(), SUM(), AVG(), MIN(), and MAX() for totals and averages.
+
+Creating structure
+
+• Create a database and table:sql
+CREATE DATABASE test_db;
+CREATE TABLE greetings (
+  id INT PRIMARY KEY,
+  message VARCHAR(255)
+);
+Usa el código con precaución.
+(Data definition commands also include ALTER, DROP, and TRUNCATE.)
+For hands-on practice, check out the W3Schools SQL Examples interactive editor or the LearnSQL 20 Basic SQL Query Examples walkthrough.
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
