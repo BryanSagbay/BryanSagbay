@@ -1,9 +1,5 @@
 
 
-• Aggregates: COUNT(), SUM(), AVG(), MIN(), and MAX() summarize groups of rows, usually paired with GROUP BY and HAVING.
-
-Adding, Changing, and Removing Rows (DML)
-
 • Insert: INSERT INTO Mattress_table (brand_name, cost) VALUES ('A', '499'); adds a new record.
 • Update & Delete: UPDATE modifies existing rows and DELETE removes rows—always preview with SELECT first so you don't hit the wrong records.
 
