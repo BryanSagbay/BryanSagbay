@@ -1,4 +1,3 @@
-ing text with LIKE, ranges with BETWEEN, or excluding values with NOT IN), and LIMIT caps how many rows come back.
 
 Combining Tables and Summarizing
 
