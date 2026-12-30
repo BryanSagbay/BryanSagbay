@@ -1,7 +1,5 @@
 
-Combining Tables and Summarizing
 
-• Joins: JOIN (such as INNER JOIN, LEFT JOIN, RIGHT JOIN, or FULL OUTER JOIN) links rows across tables using a matching key.
 • Aggregates: COUNT(), SUM(), AVG(), MIN(), and MAX() summarize groups of rows, usually paired with GROUP BY and HAVING.
 
 Adding, Changing, and Removing Rows (DML)
