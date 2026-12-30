@@ -1,6 +1,4 @@
-
-• Filtered and sorted: SELECT first_name, last_name FROM employees ORDER BY last_name; returns selected columns in alphabetical order.
-• Conditions: WHERE filters rows (for example, matching text with LIKE, ranges with BETWEEN, or excluding values with NOT IN), and LIMIT caps how many rows come back.
+ing text with LIKE, ranges with BETWEEN, or excluding values with NOT IN), and LIMIT caps how many rows come back.
 
 Combining Tables and Summarizing
 
