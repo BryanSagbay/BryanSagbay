@@ -1,12 +1,4 @@
 
-select studentID, FullName, sat_score, recordUpdated, 3+2 as five, now() as currentDate from student; The following example is sim...
-Indeed
-10 Uses of SQL (With Definition, Benefits and Examples) | Indeed.com
-SQL (Structured Query Language): Method for retrieving, accessing, and manipulating stored data across multiple programs, systems,
-YouTube·Super SQA | QA Automation
-15:11
-SQL Introduction: What is SQL? What Is It Used For and Examples
-GeeksforGeeks
 Structured Query Language (SQL) - GeeksforGeeks
 ### Create a database named test_db SQL CREATE DATABASE test_db; Show more ### Use the test_db database SQL USE test_db; Show more...
         
