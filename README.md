@@ -1,9 +1,3 @@
-
-Structure and Permissions (DDL & DCL)
-
-• Create tables: CREATE TABLE greetings (id INT PRIMARY KEY, message VARCHAR(255)); sets up a table and its rules.
-• Access control: GRANT SELECT ON inventory TO rita, anny; gives specific users read access.
-For hands-on practice, W3Schools SQL Examples opens commands in an interactive editor, and LearnSQL's 20 Basic SQL Query Examples walks through beginner queries with sample outputs.
 <div align="center">
  <!-- TYPING ANIMATION -->
         <a href="https://github.com/BryanSagbay"> <img
