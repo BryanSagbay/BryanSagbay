@@ -1,6 +1,4 @@
        
-Visión general creada por IA
-
 Common SQL examples include SELECT queries to read rows, INSERT to add records, UPDATE and DELETE to change or remove data, and CREATE statements to define tables.
 
 Reading and Filtering Data (DQL)
