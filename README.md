@@ -1,9 +1,4 @@
-What is SQL? - Structured Query Language (SQL) Explained - AWS
-Structured query language (SQL) is a programming language for storing and processing information in a relational database. You can...
-YouTube·Kevin Stratvert
-6m
-SQL Tutorial for Beginners
-OPC Router
+
 What is SQL? Basics, commands and application examples - OPC Router
 SQL queries and functions SQL queries use the SELECT command to retrieve data from one or more tables. Conditions can be added wit...
 freeCodeCamp
