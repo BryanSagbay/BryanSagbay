@@ -1,8 +1,4 @@
 
-
-• Insert: INSERT INTO Mattress_table (brand_name, cost) VALUES ('A', '499'); adds a new record.
-• Update & Delete: UPDATE modifies existing rows and DELETE removes rows—always preview with SELECT first so you don't hit the wrong records.
-
 Structure and Permissions (DDL & DCL)
 
 • Create tables: CREATE TABLE greetings (id INT PRIMARY KEY, message VARCHAR(255)); sets up a table and its rules.
