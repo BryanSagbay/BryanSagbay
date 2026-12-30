@@ -1,8 +1,4 @@
 
-What is SQL? Basics, commands and application examples - OPC Router
-SQL queries and functions SQL queries use the SELECT command to retrieve data from one or more tables. Conditions can be added wit...
-freeCodeCamp
-The Best SQL Examples - freeCodeCamp
 select studentID, FullName, sat_score, recordUpdated, 3+2 as five, now() as currentDate from student; The following example is sim...
 Indeed
 10 Uses of SQL (With Definition, Benefits and Examples) | Indeed.com
