@@ -1,8 +1,4 @@
 
-20 Basic SQL Query Examples for Beginners | LearnSQL.com
-# 20 Basic SQL Query Examples for Beginners * 7. Selecting Two Columns and Ordering Descendingly by One Column * 8. Selecting Two ...
-W3Schools
-SQL Examples - W3Schools
 SQL Examples. ❮ Previous Next ❯ · SQL Examples. This page covers all the SQL examples from the SQL tutorial. Each example opens in...
 YouTube·Data Geek is my name
 16m
