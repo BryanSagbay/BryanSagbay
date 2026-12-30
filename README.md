@@ -1,10 +1,5 @@
 
 
-• Insert: INSERT INTO Mattress_table (brand_name, cost) VALUES ('A', '499'); adds a new record.
-• Update & Delete: UPDATE modifies existing rows and DELETE removes rows—always preview with SELECT first so you don't hit the wrong records.
-
-Structure and Permissions (DDL & DCL)
-
 • Create tables: CREATE TABLE greetings (id INT PRIMARY KEY, message VARCHAR(255)); sets up a table and its rules.
 • Access control: GRANT SELECT ON inventory TO rita, anny; gives specific users read access.
 For hands-on practice, W3Schools SQL Examples opens commands in an interactive editor, and LearnSQL's 20 Basic SQL Query Examples walks through beginner queries with sample outputs.
