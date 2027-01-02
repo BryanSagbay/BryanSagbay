@@ -1,5 +1,5 @@
 
-okey 
+ 
 
 ni me llames 
 HSBC 
