@@ -1,6 +1,5 @@
 
 todo bien
-no me hables estoy con mi ñorita
 okey 
 no me hables
 ni me llames 
