@@ -1,7 +1,5 @@
 
  
-
-ni me llames 
 HSBC 
 bznbx
 
