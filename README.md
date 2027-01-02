@@ -1,5 +1,4 @@
 
-todo bien
 okey 
 no me hables
 ni me llames 
