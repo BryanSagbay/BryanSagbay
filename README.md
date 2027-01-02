@@ -1,5 +1,4 @@
 hola
-cómo estástod
 todo bien
 no me hables estoy con mi ñorita
 okey 
